@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northstar Labs - Applied Research & Innovation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">Northstar Labs</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Turning Research Into Reality</h1>
+      <p>We partner with forward-thinking organizations to solve hard problems at the intersection of science, engineering, and design.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>Founded in 2018, Northstar Labs is an applied-research consultancy based in Cambridge, MA. Our team of scientists, engineers, and designers works across disciplines to deliver solutions that move from prototype to production. We believe the best ideas emerge when rigorous research meets practical constraints.</p>
+    <p>We've helped clients in healthcare, energy, and advanced manufacturing tackle challenges that off-the-shelf tools can't solve — from novel sensor systems to real-time data pipelines processing millions of events per second.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>What We Do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Research & Prototyping</h3>
+        <p>We take nascent ideas from whiteboard to working prototype. Our rapid-iteration process validates feasibility early and reduces downstream risk.</p>
+      </div>
+      <div class="card">
+        <h3>Data & Systems Engineering</h3>
+        <p>From real-time pipelines to embedded firmware, we build the infrastructure that turns raw data into actionable insight at scale.</p>
+      </div>
+      <div class="card">
+        <h3>Technical Strategy</h3>
+        <p>Not every problem needs new code. We help leadership teams evaluate build-vs-buy decisions, audit architectures, and chart technology roadmaps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <textarea name="message" placeholder="How can we help?" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="form-status" class="form-status" hidden></p>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Northstar Labs. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
